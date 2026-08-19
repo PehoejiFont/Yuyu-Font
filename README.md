@@ -29,6 +29,11 @@ The family consists of two variations that share capital letters: *Yuyu Mid* and
 
 Julia García López is a visual designer and artist with a degree in Fine Arts, whose practice lies at the intersection of traditional visual arts and digital experimentation. Originally from Seville, Spain, and with four years of experience living and exhibiting in the UK, Julia brings an international and multidisciplinary perspective to type design. Her aim is to create typefaces that not only communicate text but also capture the vibrancy and movement of the contemporary digital age. Follow her story at [Instagram](https://www.instagram.com/julia.garcia.lopez/) | [Website](https://thearteofjulia.es/)
 
+![Sample Image](documentation/yuyu-promotional-sample1.png)
+![Sample Image](documentation/yuyu-promotional-sample2.png)
+![Sample Image](documentation/yuyu-promotional-sample3.png)
+![Sample Image](documentation/yuyu-promotional-sample4.png)
+
 ## Building
 
 Fonts are built automatically by GitHub Actions - take a look in the "Actions" tab for the latest build.
